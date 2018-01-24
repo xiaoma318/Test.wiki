@@ -1,3 +1,6 @@
 Welcome to the Test wiki!
-`public static void main(String[] args){
-}`
+```java 
+public static void main(String[] args){
+    System.out.println();
+}
+```
